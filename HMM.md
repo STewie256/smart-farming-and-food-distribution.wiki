@@ -1,0 +1,7 @@
+![pexels-askar-abayev-5637912](https://github.com/STewie256/smart-farming-and-food-distribution/assets/174008180/927396c8-8550-4062-bec7-1d34288b956d)
+![pexels-christina99999-20956991](https://github.com/STewie256/smart-farming-and-food-distribution/assets/174008180/e83ddfbe-c5a9-4dde-b4ca-3d1166217eb0)
+![pexels-cottonbro-3585089](https://github.com/STewie256/smart-farming-and-food-distribution/assets/174008180/c4598781-b295-43f0-aaf6-1d64e1de30c2)
+![pexels-erikscheel-95425](https://github.com/STewie256/smart-farming-and-food-distribution/assets/174008180/c359bae2-31b6-4bee-a821-962e1ceef4de)
+![pexels-jonasvonwerne-2168838](https://github.com/STewie256/smart-farming-and-food-distribution/assets/174008180/61eb86e2-627b-4b74-a55c-b53f64a55f32)
+![pexels-karolina-grabowska-4464918](https://github.com/STewie256/smart-farming-and-food-distribution/assets/174008180/24196f23-5952-4702-9bec-98e9ffda9c8e)
+![pexels-mart-production-8078379](https://github.com/STewie256/smart-farming-and-food-distribution/assets/174008180/ab2b7004-cfb7-4dd3-8c38-9897a2630f1a)
